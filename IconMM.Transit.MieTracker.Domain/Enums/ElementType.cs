@@ -1,0 +1,15 @@
+namespace IconMM.Transit.MieTracker.Domain.Enums;
+
+public enum ElementType
+{
+    CIRCUITO_VIA_FLAG = 0,
+    SENAL_FLAG = 20,
+    VUELTA_AUTOMATICA_FLAG = 45,
+    ENCLAVADO_DE_AGUJA_FLAG = 65,
+    LANZADERA_FLAG = 68,
+    ULTIMO_ELEM_FLAG = 98,
+    CAMBIO_HORA_FLAG = 99,
+    ORDEN_TELEIND_FLAG = 100,
+    CAMBIO_ATRIBUTOS_FLAG = 101,
+    ESTADO_SATELITE_FLAG = 102
+}

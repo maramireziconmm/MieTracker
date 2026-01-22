@@ -1,0 +1,45 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="AspNetCore.HealthChecks.MongoDb"/>
+        <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions"/>
+        <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions"/>
+        <PackageReference Include="MongoDB.Driver"/>
+        <PackageReference Include="Microsoft.Extensions.Logging.Abstractions"/>
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\IconMM.Transit.MieTracker.Domain\IconMM.Transit.MieTracker.Domain.csproj"/>
+        <ProjectReference Include="..\IconMM.Transit.MieTracker.Infrastructure.MongoDb.QueryService\IconMM.Transit.MieTracker.Infrastructure.MongoDb.QueryService.csproj"/>
+    </ItemGroup>
+
+    <ItemGroup>
+        <None Include="_Migrations\**\*.json" CopyToOutputDirectory="PreserveNewest"/>
+        <None Update="_Migrations\Scripts\002 - DiaryFramesIndex.json">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="_Migrations\Scripts\003 - HistoryFramesIndex.json">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="_Migrations\Scripts\004 - TrainIndex.json">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="_Migrations\Scripts\005 - MoreTrainIndex.json">
+          <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="_Migrations\Scripts\006 - TrainRouteIndex.json">
+          <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="_Migrations\Scripts\007 - ControlPointIndex.json">
+          <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+    </ItemGroup>
+
+
+</Project>

@@ -1,0 +1,59 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <InvariantGlobalization>true</InvariantGlobalization>
+        <DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
+        <!--        <OutputType>WinExe</OutputType>-->
+    </PropertyGroup>
+
+    <ItemGroup>
+        <None Update="appsettings.json">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+            <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+        </None>
+        <!-- En Debug lo copio para dev local -->
+        <Content Update="appsettings.Development.json" Condition="'$(Configuration)'=='Debug'">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+            <CopyToPublishDirectory>Never</CopyToPublishDirectory>
+        </Content>
+
+        <!-- En cualquier otra config (Release/Publish) no lo copio -->
+        <Content Update="appsettings.Development.json" Condition="'$(Configuration)'!='Debug'">
+            <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+            <CopyToPublishDirectory>Never</CopyToPublishDirectory>
+        </Content>
+    </ItemGroup>
+
+
+    <ItemGroup>
+        <Content Include="..\.dockerignore">
+            <Link>.dockerignore</Link>
+        </Content>
+    </ItemGroup>
+
+    <ItemGroup>
+
+        <PackageReference Include="Artifact.Transit.Logging"/>
+
+        <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions"/>
+        <PackageReference Include="Serilog"/>
+        <PackageReference Include="Serilog.AspNetCore"/>
+        <PackageReference Include="Serilog.Sinks.Console"/>
+        <PackageReference Include="Serilog.Sinks.File"/>
+        <PackageReference Include="Serilog.Sinks.OpenTelemetry"/>
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\IconMM.Transit.MieTracker.Application\IconMM.Transit.MieTracker.Application.csproj"/>
+        <ProjectReference Include="..\IconMM.Transit.MieTracker.Domain\IconMM.Transit.MieTracker.Domain.csproj"/>
+        <ProjectReference Include="..\IconMM.Transit.MieTracker.Infrastructure.Cache.Repository\IconMM.Transit.MieTracker.Infrastructure.Cache.Repository.csproj"/>
+        <ProjectReference Include="..\IconMM.Transit.MieTracker.Infrastructure.Messaging\IconMM.Transit.MieTracker.Infrastructure.Messaging.csproj"/>
+        <ProjectReference Include="..\IconMM.Transit.MieTracker.Infrastructure.MongoDb.ChangeStream\IconMM.Transit.MieTracker.Infrastructure.MongoDb.ChangeStream.csproj"/>
+        <ProjectReference Include="..\IconMM.Transit.MieTracker.Infrastructure.MongoDb.QueryService\IconMM.Transit.MieTracker.Infrastructure.MongoDb.QueryService.csproj"/>
+        <ProjectReference Include="..\IconMM.Transit.MieTracker.Infrastructure.MongoDb.Repository\IconMM.Transit.MieTracker.Infrastructure.MongoDb.Repository.csproj"/>
+    </ItemGroup>
+
+</Project>

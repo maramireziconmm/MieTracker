@@ -1,0 +1,13 @@
+{
+  "command": {
+    "createIndexes": "Train",
+    "indexes": [
+      {
+        "key": {
+          "technical_key": 1
+        },
+        "name": "technical_key_1"
+      }
+    ]
+  }
+}

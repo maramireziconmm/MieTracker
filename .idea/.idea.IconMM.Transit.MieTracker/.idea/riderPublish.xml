@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="LocationsWithSilentDeleteHolder">
+    <option name="locations">
+      <list>
+        <option value="//int.iconmm.com/data/repositorioDevOps/Transporte/MieTracking/Connector" />
+        <option value="//int.iconmm.com/data/repositorioDevOps/Transporte/MieTracking/EventTrigger" />
+        <option value="//int.iconmm.com/data/repositorioDevOps/Transporte/MieTracking/Wrapper" />
+        <option value="$PROJECT_DIR$/IconMM.Transit.MieTracker.Host.Connector/bin/Release/net9.0/win-x64/publish" />
+        <option value="$PROJECT_DIR$/IconMM.Transit.MieTracker.Host.Connector/bin/Release/net9.0" />
+        <option value="$PROJECT_DIR$/IconMM.Transit.MieTracker.Host.Wrapper/bin/Release/net9.0" />
+        <option value="$PROJECT_DIR$/IconMM.Transit.MieTracker.Host.Wrapper/bin/Release/net9.0/win-x64" />
+        <option value="$PROJECT_DIR$/IconMM.Transit.MieTracker.Host.Wrapper/bin/Release/net9.0/win-x86" />
+        <option value="//int.iconmm.com/data/repositorioDevOps/Transporte/MieTracking/FrameGenerator" />
+      </list>
+    </option>
+  </component>
+</project>

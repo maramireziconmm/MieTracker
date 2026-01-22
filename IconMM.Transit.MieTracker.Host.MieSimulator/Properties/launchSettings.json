@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json.schemastore.org/launchsettings.json",
+  "profiles": {
+    "http": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": false,
+      "launchUrl": "swagger",
+      "applicationUrl": "http://localhost:5196",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    },
+    "http-simulator-1": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": false,
+      "launchUrl": "swagger",
+      "applicationUrl": "http://localhost:5101",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "MIESIMULATOR_WEBSOCKET_CONFIG_PORT": "4047",
+        "MIESIMULATOR_FAKE_DATA_PATH": "C:\\Deneva\\resources\\MieSimulatorLogs\\Adif-Mie",
+        "MIESIMULATOR_TIME_BETWEEN_PUBLISHES_IN_SECONDS": "1",
+        "MIESIMULATOR_SIMULATOR_TYPE": "MieTcpClient"
+      }
+    },
+    "http-simulator-2": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": false,
+      "launchUrl": "swagger",
+      "applicationUrl": "http://localhost:5102",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "MIESIMULATOR_WEBSOCKET_CONFIG_PORT": "4048",
+        "MIESIMULATOR_FAKE_DATA_PATH": "C:\\Deneva\\resources\\MieSimulatorLogs\\Mmad\\2025-03-26"
+      }
+    }
+  }
+}

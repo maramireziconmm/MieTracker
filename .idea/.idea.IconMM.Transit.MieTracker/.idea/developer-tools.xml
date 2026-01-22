@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DeveloperToolsToolWindowSettingsV1" lastSelectedContentNodeId="xml-text-escape" pluginVersion="7.1.0">
+    <developerToolsConfigurations>
+      <developerToolConfiguration developerToolId="text-format-converter" id="4d94d2e8-8274-413b-bca1-0166a7aed510" name="Workbench">
+        <properties>
+          <property key="sourceText" type="INPUT" value="kotlin.String|&lt;automation&gt;&lt;alta_en_CTC&gt;  &lt;control_system&gt;MIE&lt;/control_system&gt;    &lt;service&gt;        &lt;code&gt;16207&lt;/code&gt;        &lt;codeindeneva&gt;186&lt;/codeindeneva&gt;        &lt;codemie&gt;1_16207_125:10:14&lt;/codemie&gt;    &lt;/service&gt;    &lt;control_point_origen_eventoCV&gt;        &lt;name&gt;MIRANDA DE EBRO&lt;/name&gt;    &lt;/control_point_origen_eventoCV&gt;&lt;/alta_en_CTC&gt;&lt;/automation&gt;" />
+          <property key="firstLanguage" type="CONFIGURATION" value="CodeFormattingConverter-Language|XML" />
+          <property key="targetText" type="INPUT" value="kotlin.String|---&#10;alta_en_CTC:&#10;  control_system: &quot;MIE&quot;&#10;  service:&#10;    code: &quot;16207&quot;&#10;    codeindeneva: &quot;186&quot;&#10;    codemie: &quot;1_16207_125:10:14&quot;&#10;  control_point_origen_eventoCV:&#10;    name: &quot;MIRANDA DE EBRO&quot;&#10;" />
+        </properties>
+      </developerToolConfiguration>
+      <developerToolConfiguration developerToolId="xml-text-escape" id="6183f669-0ef2-491f-8afe-96abba6b4f50" name="Workbench">
+        <properties>
+          <property key="sourceText" type="INPUT" value="kotlin.String|&lt;automation&gt;&lt;alta_en_CTC&gt;  &lt;control_system&gt;MIE&lt;/control_system&gt;    &lt;service&gt;        &lt;code&gt;16207&lt;/code&gt;        &lt;codeindeneva&gt;186&lt;/codeindeneva&gt;        &lt;codemie&gt;1_16207_125:10:14&lt;/codemie&gt;    &lt;/service&gt;    &lt;control_point_origen_eventoCV&gt;        &lt;name&gt;MIRANDA DE EBRO&lt;/name&gt;    &lt;/control_point_origen_eventoCV&gt;&lt;/alta_en_CTC&gt;&lt;/automation&gt;" />
+          <property key="targetText" type="INPUT" value="kotlin.String|&amp;lt;automation&amp;gt;&amp;lt;alta_en_CTC&amp;gt;  &amp;lt;control_system&amp;gt;MIE&amp;lt;/control_system&amp;gt;    &amp;lt;service&amp;gt;        &amp;lt;code&amp;gt;16207&amp;lt;/code&amp;gt;        &amp;lt;codeindeneva&amp;gt;186&amp;lt;/codeindeneva&amp;gt;        &amp;lt;codemie&amp;gt;1_16207_125:10:14&amp;lt;/codemie&amp;gt;    &amp;lt;/service&amp;gt;    &amp;lt;control_point_origen_eventoCV&amp;gt;        &amp;lt;name&amp;gt;MIRANDA DE EBRO&amp;lt;/name&amp;gt;    &amp;lt;/control_point_origen_eventoCV&amp;gt;&amp;lt;/alta_en_CTC&amp;gt;&amp;lt;/automation&amp;gt;" />
+        </properties>
+      </developerToolConfiguration>
+      <developerToolConfiguration developerToolId="base64-encoder-decoder" id="c1f7327c-a728-44e5-a6c5-0b5d1c147408" name="Workbench">
+        <properties>
+          <property key="sourceText" type="INPUT" value="kotlin.String|ThirdPartyPublication" />
+          <property key="targetText" type="INPUT" value="kotlin.String|VGhpcmRQYXJ0eVB1YmxpY2F0aW9u" />
+        </properties>
+      </developerToolConfiguration>
+    </developerToolsConfigurations>
+    <expandedGroupNodeIds />
+  </component>
+</project>

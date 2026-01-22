@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'/>
+    <title>MongoFramesExceptionBench-20250812-133913</title>
+
+    <style type="text/css">
+        table {
+            border-collapse: collapse;
+            display: block;
+            width: 100%;
+            overflow: auto;
+        }
+
+        td, th {
+            padding: 6px 13px;
+            border: 1px solid #ddd;
+            text-align: right;
+        }
+
+        tr {
+            background-color: #fff;
+            border-top: 1px solid #ccc;
+        }
+
+        tr:nth-child(even) {
+            background: #f8f8f8;
+        }
+    </style>
+</head>
+<body>
+<pre><code>
+BenchmarkDotNet v0.15.2, Windows 11 (10.0.26100.4770/24H2/2024Update/HudsonValley)
+Unknown processor
+.NET SDK 9.0.304
+  [Host]     : .NET 9.0.8 (9.0.825.36511), X64 RyuJIT AVX2
+  Job-LUQXIP : .NET 9.0.8 (9.0.825.36511), X64 RyuJIT AVX2
+</code></pre>
+<pre><code>Runtime=.NET 9.0  Force=True  InvocationCount=1  
+IterationCount=1  LaunchCount=1  UnrollFactor=1  
+WarmupCount=0  
+</code></pre>
+
+<table>
+    <thead>
+    <tr>
+        <th>Method</th>
+        <th>N</th>
+        <th>DuplicatePercent</th>
+        <th>Mean</th>
+        <th>Error</th>
+        <th>Rank</th>
+        <th>Baseline</th>
+        <th>Gen0</th>
+        <th>Completed Work Items</th>
+        <th>Lock Contentions</th>
+        <th>Gen1</th>
+        <th>Gen2</th>
+        <th>Allocated</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td>&#39;Who’s missing (ventana) + InsertMany solo nuevos (Current day)&#39;</td>
+        <td>250000</td>
+        <td>99</td>
+        <td>10.63 s</td>
+        <td>NA</td>
+        <td>1</td>
+        <td>No</td>
+        <td>15000.0000</td>
+        <td>2262.0000</td>
+        <td>-</td>
+        <td>11000.0000</td>
+        <td>-</td>
+        <td>237.41 MB</td>
+    </tr>
+    <tr>
+        <td>&#39;Who’s missing (ventana) + InsertMany solo nuevos (Now minus 6h)&#39;</td>
+        <td>250000</td>
+        <td>99</td>
+        <td>14.76 s</td>
+        <td>NA</td>
+        <td>2</td>
+        <td>No</td>
+        <td>45000.0000</td>
+        <td>3394.0000</td>
+        <td>1.0000</td>
+        <td>29000.0000</td>
+        <td>-</td>
+        <td>669.37 MB</td>
+    </tr>
+    <tr>
+        <td>&#39;InsertMany pararelo con % duplicados preconstruidos&#39;</td>
+        <td>250000</td>
+        <td>99</td>
+        <td>18.63 s</td>
+        <td>NA</td>
+        <td>3</td>
+        <td>No</td>
+        <td>134000.0000</td>
+        <td>7081.0000</td>
+        <td>4.0000</td>
+        <td>76000.0000</td>
+        <td>1000.0000</td>
+        <td>1952.72 MB</td>
+    </tr>
+    <tr>
+        <td>&#39;InsertMany con % duplicados preconstruidos&#39;</td>
+        <td>250000</td>
+        <td>99</td>
+        <td>41.36 s</td>
+        <td>NA</td>
+        <td>4</td>
+        <td>No</td>
+        <td>133000.0000</td>
+        <td>6815.0000</td>
+        <td>1.0000</td>
+        <td>72000.0000</td>
+        <td>1000.0000</td>
+        <td>1951.36 MB</td>
+    </tr>
+    <tr>
+        <td>&#39;BulkWrite con Upsert + $setOnInsert&#39;</td>
+        <td>250000</td>
+        <td>99</td>
+        <td>93.16 s</td>
+        <td>NA</td>
+        <td>5</td>
+        <td>No</td>
+        <td>314000.0000</td>
+        <td>1966.0000</td>
+        <td>15.0000</td>
+        <td>105000.0000</td>
+        <td>1000.0000</td>
+        <td>3814.51 MB</td>
+    </tr>
+    <tr>
+        <td>&#39;BulkWrite con Upsert + $setOnInsert With PararellForEach&#39;</td>
+        <td>250000</td>
+        <td>99</td>
+        <td>93.81 s</td>
+        <td>NA</td>
+        <td>6</td>
+        <td>No</td>
+        <td>315000.0000</td>
+        <td>2023.0000</td>
+        <td>29.0000</td>
+        <td>106000.0000</td>
+        <td>1000.0000</td>
+        <td>3822.18 MB</td>
+    </tr>
+    </tbody>
+</table>
+</body>
+</html>

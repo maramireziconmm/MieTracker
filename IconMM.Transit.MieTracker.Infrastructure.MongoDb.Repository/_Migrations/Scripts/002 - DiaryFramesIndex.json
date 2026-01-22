@@ -1,0 +1,34 @@
+{
+  "command": {
+    "createIndexes": "Diary_frames",
+    "indexes": [
+      {
+        "key": {
+          "created_at": 1
+        },
+        "name": "created_at_1",
+        "expireAfterSeconds": 300
+      },
+      {
+        "key": {
+          "_fts": "text",
+          "_ftsx": 1
+        },
+        "name": "hash_text",
+        "unique": true,
+        "weights": {
+          "hash": 1
+        },
+        "default_language": "english",
+        "language_override": "language",
+        "textIndexVersion": 3
+      },
+      {
+        "key": {
+          "mie_id": 1
+        },
+        "name": "mie_id_1"
+      }
+    ]
+  }
+}

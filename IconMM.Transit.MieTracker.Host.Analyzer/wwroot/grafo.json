@@ -1,0 +1,857 @@
+[
+  {
+    "Id": "68dd4e98484783ea86866dae",
+    "SampleSize": 62,
+    "Line": "3",
+    "Direction": 0,
+    "From": "VMA7O",
+    "To": "VM33O",
+    "AvgDuration": 8
+  },
+  {
+    "Id": "68dd4e98484783ea868672fb",
+    "SampleSize": 68,
+    "Line": "3",
+    "Direction": 0,
+    "From": "VM33O",
+    "To": "VM33AO",
+    "AvgDuration": 7
+  },
+  {
+    "Id": "68dd4e97484783ea868668bd",
+    "SampleSize": 69,
+    "Line": "3",
+    "Direction": 0,
+    "From": "VM33AO",
+    "To": "VM33BO",
+    "AvgDuration": 7
+  },
+  {
+    "Id": "68dd4e96484783ea8686583b",
+    "SampleSize": 71,
+    "Line": "3",
+    "Direction": 0,
+    "From": "VM33BO",
+    "To": "VM33CO",
+    "AvgDuration": 7
+  },
+  {
+    "Id": "68dd4e97484783ea868660e2",
+    "SampleSize": 72,
+    "Line": "3",
+    "Direction": 0,
+    "From": "VM33CO",
+    "To": "VM33DO",
+    "AvgDuration": 8
+  },
+  {
+    "Id": "68dd4e97484783ea868668a3",
+    "SampleSize": 74,
+    "Line": "3",
+    "Direction": 0,
+    "From": "VM33DO",
+    "To": "VM33EO",
+    "AvgDuration": 4
+  },
+  {
+    "Id": "68dd4e96484783ea868654a2",
+    "SampleSize": 68,
+    "Line": "3",
+    "Direction": 0,
+    "From": "VM33EO",
+    "To": "VMA9O",
+    "AvgDuration": 4
+  },
+  {
+    "Id": "68dd4e9c484783ea8686a753",
+    "SampleSize": 60,
+    "Line": "3",
+    "Direction": 0,
+    "From": "VMA9O",
+    "To": "VMSC1O",
+    "AvgDuration": 13
+  },
+  {
+    "Id": "68dd4e9b484783ea868696a8",
+    "SampleSize": 68,
+    "Line": "3",
+    "Direction": 0,
+    "From": "VMSC1O",
+    "To": "VM35O",
+    "AvgDuration": 7
+  },
+  {
+    "Id": "68dd4e9c484783ea86869df5",
+    "SampleSize": 79,
+    "Line": "3",
+    "Direction": 0,
+    "From": "VM35O",
+    "To": "VM35AO",
+    "AvgDuration": 7
+  },
+  {
+    "Id": "68dd4e9a484783ea868684e1",
+    "SampleSize": 72,
+    "Line": "3",
+    "Direction": 0,
+    "From": "VM35AO",
+    "To": "VM35BO",
+    "AvgDuration": 8
+  },
+  {
+    "Id": "68dd4e96484783ea86865424",
+    "SampleSize": 78,
+    "Line": "3",
+    "Direction": 0,
+    "From": "VM35BO",
+    "To": "VM35CO",
+    "AvgDuration": 8
+  },
+  {
+    "Id": "68dd4e9d484783ea8686ad79",
+    "SampleSize": 80,
+    "Line": "3",
+    "Direction": 0,
+    "From": "VM35CO",
+    "To": "VMA11O",
+    "AvgDuration": 4
+  },
+  {
+    "Id": "68dd4e96484783ea868653c3",
+    "SampleSize": 64,
+    "Line": "3",
+    "Direction": 0,
+    "From": "VMA11O",
+    "To": "VMVC1O",
+    "AvgDuration": 7
+  },
+  {
+    "Id": "68dd4e98484783ea86867717",
+    "SampleSize": 67,
+    "Line": "3",
+    "Direction": 0,
+    "From": "VMVC1O",
+    "To": "VMA13O",
+    "AvgDuration": 11
+  },
+  {
+    "Id": "68dd4e99484783ea86867c53",
+    "SampleSize": 75,
+    "Line": "3",
+    "Direction": 0,
+    "From": "VMA13O",
+    "To": "VM37O",
+    "AvgDuration": 5
+  },
+  {
+    "Id": "68dd4e9b484783ea86869cad",
+    "SampleSize": 75,
+    "Line": "3",
+    "Direction": 0,
+    "From": "VM37O",
+    "To": "VM37AO",
+    "AvgDuration": 7
+  },
+  {
+    "Id": "68dd4e98484783ea8686773c",
+    "SampleSize": 74,
+    "Line": "3",
+    "Direction": 0,
+    "From": "VM37AO",
+    "To": "VM37BO",
+    "AvgDuration": 8
+  },
+  {
+    "Id": "68dd4e99484783ea86867efb",
+    "SampleSize": 71,
+    "Line": "3",
+    "Direction": 0,
+    "From": "VM37BO",
+    "To": "VM37CO",
+    "AvgDuration": 6
+  },
+  {
+    "Id": "68dd4e9a484783ea86868fb0",
+    "SampleSize": 64,
+    "Line": "3",
+    "Direction": 0,
+    "From": "VM37CO",
+    "To": "VMCA1O",
+    "AvgDuration": 13
+  },
+  {
+    "Id": "68dd4e96484783ea86865a0e",
+    "SampleSize": 59,
+    "Line": "3",
+    "Direction": 0,
+    "From": "VMCA1O",
+    "To": "FM39O",
+    "AvgDuration": 15
+  },
+  {
+    "Id": "68dd4e9d484783ea8686ad43",
+    "SampleSize": 59,
+    "Line": "3",
+    "Direction": 0,
+    "From": "FM39O",
+    "To": "FM39AO",
+    "AvgDuration": 8
+  },
+  {
+    "Id": "68dd4e99484783ea86867d46",
+    "SampleSize": 71,
+    "Line": "3",
+    "Direction": 0,
+    "From": "FM39AO",
+    "To": "FM39BO",
+    "AvgDuration": 7
+  },
+  {
+    "Id": "68dd4e9a484783ea86868680",
+    "SampleSize": 63,
+    "Line": "3",
+    "Direction": 0,
+    "From": "FM39BO",
+    "To": "FM39CO",
+    "AvgDuration": 6
+  },
+  {
+    "Id": "68dd4e96484783ea8686557a",
+    "SampleSize": 70,
+    "Line": "3",
+    "Direction": 0,
+    "From": "FM39CO",
+    "To": "FMA1O",
+    "AvgDuration": 4
+  },
+  {
+    "Id": "68dd4e99484783ea86867eb2",
+    "SampleSize": 63,
+    "Line": "3",
+    "Direction": 0,
+    "From": "FMA1O",
+    "To": "FMSF1O",
+    "AvgDuration": 9
+  },
+  {
+    "Id": "68dd4e96484783ea868653b9",
+    "SampleSize": 66,
+    "Line": "3",
+    "Direction": 0,
+    "From": "FMSF1O",
+    "To": "FM41O",
+    "AvgDuration": 13
+  },
+  {
+    "Id": "68dd4e9c484783ea8686a6d7",
+    "SampleSize": 60,
+    "Line": "3",
+    "Direction": 0,
+    "From": "FM41O",
+    "To": "FM41AO",
+    "AvgDuration": 6
+  },
+  {
+    "Id": "68dd4e9a484783ea86868c18",
+    "SampleSize": 66,
+    "Line": "3",
+    "Direction": 0,
+    "From": "FM41AO",
+    "To": "FM41BO",
+    "AvgDuration": 5
+  },
+  {
+    "Id": "68dd4e9c484783ea8686a3c9",
+    "SampleSize": 63,
+    "Line": "3",
+    "Direction": 0,
+    "From": "FM41BO",
+    "To": "FMDO1O",
+    "AvgDuration": 17
+  },
+  {
+    "Id": "68dd4e9c484783ea8686a780",
+    "SampleSize": 65,
+    "Line": "3",
+    "Direction": 0,
+    "From": "FMDO1O",
+    "To": "FMA3O",
+    "AvgDuration": 11
+  },
+  {
+    "Id": "68dd4e98484783ea86866f36",
+    "SampleSize": 67,
+    "Line": "3",
+    "Direction": 0,
+    "From": "FMA3O",
+    "To": "FM43O",
+    "AvgDuration": 4
+  },
+  {
+    "Id": "68dd4e95484783ea86864fb0",
+    "SampleSize": 70,
+    "Line": "3",
+    "Direction": 0,
+    "From": "FM43O",
+    "To": "FM43AO",
+    "AvgDuration": 7
+  },
+  {
+    "Id": "68dd4e97484783ea86866ae3",
+    "SampleSize": 66,
+    "Line": "3",
+    "Direction": 0,
+    "From": "FM43AO",
+    "To": "FM43BO",
+    "AvgDuration": 6
+  },
+  {
+    "Id": "68dd4e9a484783ea86868bfb",
+    "SampleSize": 71,
+    "Line": "3",
+    "Direction": 0,
+    "From": "FM43BO",
+    "To": "LG43CO",
+    "AvgDuration": 7
+  },
+  {
+    "Id": "68dd4e95484783ea86864cd7",
+    "SampleSize": 76,
+    "Line": "3",
+    "Direction": 0,
+    "From": "LG43CO",
+    "To": "LGA1O",
+    "AvgDuration": 5
+  },
+  {
+    "Id": "68dd4e97484783ea86866959",
+    "SampleSize": 77,
+    "Line": "3",
+    "Direction": 0,
+    "From": "LGA1O",
+    "To": "LGA5O",
+    "AvgDuration": 4
+  },
+  {
+    "Id": "68dd4e9c484783ea8686a391",
+    "SampleSize": 68,
+    "Line": "3",
+    "Direction": 0,
+    "From": "LGA5O",
+    "To": "LGAL1O",
+    "AvgDuration": 11
+  },
+  {
+    "Id": "68dd4e98484783ea86866e92",
+    "SampleSize": 74,
+    "Line": "3",
+    "Direction": 0,
+    "From": "LGAL1O",
+    "To": "LGA9O",
+    "AvgDuration": 14
+  },
+  {
+    "Id": "68dd4e9a484783ea86868509",
+    "SampleSize": 75,
+    "Line": "3",
+    "Direction": 0,
+    "From": "LGA9O",
+    "To": "LGA13O",
+    "AvgDuration": 3
+  },
+  {
+    "Id": "68dd4e9b484783ea8686974b",
+    "SampleSize": 85,
+    "Line": "3",
+    "Direction": 0,
+    "From": "LGA13O",
+    "To": "LG45O",
+    "AvgDuration": 5
+  },
+  {
+    "Id": "68dd4e9c484783ea8686a2fe",
+    "SampleSize": 76,
+    "Line": "3",
+    "Direction": 0,
+    "From": "LG45O",
+    "To": "LG45AO",
+    "AvgDuration": 7
+  },
+  {
+    "Id": "68dd4e9a484783ea86868910",
+    "SampleSize": 70,
+    "Line": "3",
+    "Direction": 0,
+    "From": "LG45AO",
+    "To": "LG45BO",
+    "AvgDuration": 7
+  },
+  {
+    "Id": "68dd4e9b484783ea8686975b",
+    "SampleSize": 70,
+    "Line": "3",
+    "Direction": 0,
+    "From": "LG45BO",
+    "To": "LG45CO",
+    "AvgDuration": 6
+  },
+  {
+    "Id": "68dd4e98484783ea86867195",
+    "SampleSize": 70,
+    "Line": "3",
+    "Direction": 0,
+    "From": "LG45CO",
+    "To": "LGA15O",
+    "AvgDuration": 4
+  },
+  {
+    "Id": "68dd4e95484783ea86864be8",
+    "SampleSize": 59,
+    "Line": "3",
+    "Direction": 0,
+    "From": "LGA15O",
+    "To": "LGL1O",
+    "AvgDuration": 12
+  },
+  {
+    "Id": "68dd4e9d484783ea8686ac0a",
+    "SampleSize": 63,
+    "Line": "3",
+    "Direction": 0,
+    "From": "LGL1O",
+    "To": "LGA17O",
+    "AvgDuration": 11
+  },
+  {
+    "Id": "68dd4e9a484783ea868687f6",
+    "SampleSize": 74,
+    "Line": "3",
+    "Direction": 0,
+    "From": "LGA17O",
+    "To": "LG47O",
+    "AvgDuration": 4
+  },
+  {
+    "Id": "68dd4e99484783ea86868008",
+    "SampleSize": 71,
+    "Line": "3",
+    "Direction": 0,
+    "From": "LG47O",
+    "To": "LG47AO",
+    "AvgDuration": 5
+  },
+  {
+    "Id": "68dd4e98484783ea86866c18",
+    "SampleSize": 74,
+    "Line": "3",
+    "Direction": 0,
+    "From": "LG47AO",
+    "To": "LG47BO",
+    "AvgDuration": 7
+  },
+  {
+    "Id": "68dd4e98484783ea86866e94",
+    "SampleSize": 59,
+    "Line": "3",
+    "Direction": 0,
+    "From": "LG47BO",
+    "To": "LG47CO",
+    "AvgDuration": 4
+  },
+  {
+    "Id": "68dd4e9a484783ea86868dc0",
+    "SampleSize": 64,
+    "Line": "3",
+    "Direction": 0,
+    "From": "LG47CO",
+    "To": "LGDL1O",
+    "AvgDuration": 9
+  },
+  {
+    "Id": "68dd4e95484783ea86864faf",
+    "SampleSize": 67,
+    "Line": "3",
+    "Direction": 0,
+    "From": "LGDL1O",
+    "To": "LGA19O",
+    "AvgDuration": 12
+  },
+  {
+    "Id": "68dd4e96484783ea86865e9f",
+    "SampleSize": 67,
+    "Line": "3",
+    "Direction": 0,
+    "From": "LGA19O",
+    "To": "LG49O",
+    "AvgDuration": 4
+  },
+  {
+    "Id": "68dd4e9c484783ea8686a3e7",
+    "SampleSize": 64,
+    "Line": "3",
+    "Direction": 0,
+    "From": "LG49O",
+    "To": "LG49AO",
+    "AvgDuration": 5
+  },
+  {
+    "Id": "68dd4e9a484783ea86868549",
+    "SampleSize": 61,
+    "Line": "3",
+    "Direction": 0,
+    "From": "LG49AO",
+    "To": "LG49BO",
+    "AvgDuration": 7
+  },
+  {
+    "Id": "68dd4e95484783ea8686529f",
+    "SampleSize": 51,
+    "Line": "3",
+    "Direction": 0,
+    "From": "LG49BO",
+    "To": "LGPF1O",
+    "AvgDuration": 13
+  },
+  {
+    "Id": "68dd4e95484783ea86864de8",
+    "SampleSize": 63,
+    "Line": "3",
+    "Direction": 0,
+    "From": "LGPF1O",
+    "To": "SV51O",
+    "AvgDuration": 10
+  },
+  {
+    "Id": "68dd4e9b484783ea86869a50",
+    "SampleSize": 67,
+    "Line": "3",
+    "Direction": 0,
+    "From": "SV51O",
+    "To": "SV51AO",
+    "AvgDuration": 5
+  },
+  {
+    "Id": "68dd4e98484783ea8686773d",
+    "SampleSize": 70,
+    "Line": "3",
+    "Direction": 0,
+    "From": "SV51AO",
+    "To": "SV51BO",
+    "AvgDuration": 7
+  },
+  {
+    "Id": "68dd4e9d484783ea8686b01a",
+    "SampleSize": 68,
+    "Line": "3",
+    "Direction": 0,
+    "From": "SV51BO",
+    "To": "SV51CO",
+    "AvgDuration": 6
+  },
+  {
+    "Id": "68dd4e98484783ea86866e51",
+    "SampleSize": 80,
+    "Line": "3",
+    "Direction": 0,
+    "From": "SV51CO",
+    "To": "SVE1O",
+    "AvgDuration": 15
+  },
+  {
+    "Id": "68dd4e9c484783ea8686a229",
+    "SampleSize": 67,
+    "Line": "3",
+    "Direction": 0,
+    "From": "SVE1O",
+    "To": "SVA1O",
+    "AvgDuration": 10
+  },
+  {
+    "Id": "68dd4e9b484783ea86869621",
+    "SampleSize": 77,
+    "Line": "3",
+    "Direction": 0,
+    "From": "SVA1O",
+    "To": "SVA3O",
+    "AvgDuration": 4
+  },
+  {
+    "Id": "68dd4e9b484783ea8686944f",
+    "SampleSize": 72,
+    "Line": "3",
+    "Direction": 0,
+    "From": "SVA3O",
+    "To": "SV53O",
+    "AvgDuration": 3
+  },
+  {
+    "Id": "68dd4e9c484783ea8686a2fd",
+    "SampleSize": 75,
+    "Line": "3",
+    "Direction": 0,
+    "From": "SV53O",
+    "To": "SV53AO",
+    "AvgDuration": 6
+  },
+  {
+    "Id": "68dd4e9d484783ea8686aaf6",
+    "SampleSize": 63,
+    "Line": "3",
+    "Direction": 0,
+    "From": "SV53AO",
+    "To": "SVLV1O",
+    "AvgDuration": 14
+  },
+  {
+    "Id": "68dd4e9a484783ea868686af",
+    "SampleSize": 66,
+    "Line": "3",
+    "Direction": 0,
+    "From": "SVLV1O",
+    "To": "SV55O",
+    "AvgDuration": 13
+  },
+  {
+    "Id": "68dd4e9c484783ea8686a8e3",
+    "SampleSize": 65,
+    "Line": "3",
+    "Direction": 0,
+    "From": "SV55O",
+    "To": "SV55AO",
+    "AvgDuration": 7
+  },
+  {
+    "Id": "68dd4e99484783ea86867d8b",
+    "SampleSize": 63,
+    "Line": "3",
+    "Direction": 0,
+    "From": "SV55AO",
+    "To": "SV55BO",
+    "AvgDuration": 5
+  },
+  {
+    "Id": "68dd4e98484783ea868676eb",
+    "SampleSize": 72,
+    "Line": "3",
+    "Direction": 0,
+    "From": "SV55BO",
+    "To": "SV55CO",
+    "AvgDuration": 7
+  },
+  {
+    "Id": "68dd4e99484783ea86867d8d",
+    "SampleSize": 68,
+    "Line": "3",
+    "Direction": 0,
+    "From": "SV55CO",
+    "To": "SV55DO",
+    "AvgDuration": 7
+  },
+  {
+    "Id": "68dd4e96484783ea86865edc",
+    "SampleSize": 71,
+    "Line": "3",
+    "Direction": 0,
+    "From": "SV55DO",
+    "To": "SVS1O",
+    "AvgDuration": 13
+  },
+  {
+    "Id": "68dd4e9d484783ea8686abdb",
+    "SampleSize": 71,
+    "Line": "3",
+    "Direction": 0,
+    "From": "SVS1O",
+    "To": "SVA5O",
+    "AvgDuration": 9
+  },
+  {
+    "Id": "68dd4e9b484783ea86869460",
+    "SampleSize": 70,
+    "Line": "3",
+    "Direction": 0,
+    "From": "SVA5O",
+    "To": "SV57O",
+    "AvgDuration": 3
+  },
+  {
+    "Id": "68dd4e95484783ea86864b82",
+    "SampleSize": 71,
+    "Line": "3",
+    "Direction": 0,
+    "From": "SV57O",
+    "To": "SVA7O",
+    "AvgDuration": 4
+  },
+  {
+    "Id": "68dd4e96484783ea8686575f",
+    "SampleSize": 76,
+    "Line": "3",
+    "Direction": 0,
+    "From": "SVA7O",
+    "To": "SV57AO",
+    "AvgDuration": 3
+  },
+  {
+    "Id": "68dd4e99484783ea86867bbd",
+    "SampleSize": 69,
+    "Line": "3",
+    "Direction": 0,
+    "From": "SV57AO",
+    "To": "SV57BO",
+    "AvgDuration": 2
+  },
+  {
+    "Id": "68dd4e9c484783ea8686a0ec",
+    "SampleSize": 60,
+    "Line": "3",
+    "Direction": 0,
+    "From": "SV57BO",
+    "To": "SVC1O",
+    "AvgDuration": 17
+  },
+  {
+    "Id": "68dd4e9d484783ea8686ad31",
+    "SampleSize": 65,
+    "Line": "3",
+    "Direction": 0,
+    "From": "SVC1O",
+    "To": "RG59O",
+    "AvgDuration": 16
+  },
+  {
+    "Id": "68dd4e9d484783ea8686aa0a",
+    "SampleSize": 66,
+    "Line": "3",
+    "Direction": 0,
+    "From": "RG59O",
+    "To": "RG59AO",
+    "AvgDuration": 7
+  },
+  {
+    "Id": "68dd4e98484783ea86866c66",
+    "SampleSize": 68,
+    "Line": "3",
+    "Direction": 0,
+    "From": "RG59AO",
+    "To": "RGPE1O",
+    "AvgDuration": 17
+  },
+  {
+    "Id": "68dd4e9c484783ea8686a70a",
+    "SampleSize": 56,
+    "Line": "3",
+    "Direction": 0,
+    "From": "RGPE1O",
+    "To": "RGA1O",
+    "AvgDuration": 10
+  },
+  {
+    "Id": "68dd4e97484783ea868666f4",
+    "SampleSize": 70,
+    "Line": "3",
+    "Direction": 0,
+    "From": "RGA1O",
+    "To": "RG61O",
+    "AvgDuration": 4
+  },
+  {
+    "Id": "68dd4e9a484783ea86868a85",
+    "SampleSize": 71,
+    "Line": "3",
+    "Direction": 0,
+    "From": "RG61O",
+    "To": "RG61AO",
+    "AvgDuration": 5
+  },
+  {
+    "Id": "68dd4e9c484783ea86869f47",
+    "SampleSize": 69,
+    "Line": "3",
+    "Direction": 0,
+    "From": "RG61AO",
+    "To": "RGVR1O",
+    "AvgDuration": 16
+  },
+  {
+    "Id": "68dd4e99484783ea86867e97",
+    "SampleSize": 62,
+    "Line": "3",
+    "Direction": 0,
+    "From": "RGVR1O",
+    "To": "RG63O",
+    "AvgDuration": 14
+  },
+  {
+    "Id": "68dd4e9b484783ea86869ba5",
+    "SampleSize": 67,
+    "Line": "3",
+    "Direction": 0,
+    "From": "RG63O",
+    "To": "RG63AO",
+    "AvgDuration": 10
+  },
+  {
+    "Id": "68dd4e96484783ea868653ff",
+    "SampleSize": 57,
+    "Line": "3",
+    "Direction": 0,
+    "From": "RG63AO",
+    "To": "RGAR1O",
+    "AvgDuration": 16
+  },
+  {
+    "Id": "68dd4e99484783ea868680fc",
+    "SampleSize": 73,
+    "Line": "3",
+    "Direction": 0,
+    "From": "RGAR1O",
+    "To": "RGA3O",
+    "AvgDuration": 10
+  },
+  {
+    "Id": "68dd4e98484783ea86867440",
+    "SampleSize": 78,
+    "Line": "3",
+    "Direction": 0,
+    "From": "RGA3O",
+    "To": "RGA5O",
+    "AvgDuration": 4
+  },
+  {
+    "Id": "68dd4e9c484783ea8686a5ab",
+    "SampleSize": 72,
+    "Line": "3",
+    "Direction": 0,
+    "From": "RGA5O",
+    "To": "RG65O",
+    "AvgDuration": 4
+  },
+  {
+    "Id": "68dd4e96484783ea868657ff",
+    "SampleSize": 74,
+    "Line": "3",
+    "Direction": 0,
+    "From": "RG65O",
+    "To": "RGA7O",
+    "AvgDuration": 4
+  },
+  {
+    "Id": "68dd4e9c484783ea86869cfb",
+    "SampleSize": 61,
+    "Line": "3",
+    "Direction": 0,
+    "From": "RGA7O",
+    "To": "RGM1O",
+    "AvgDuration": 8
+  },
+  {
+    "Id": "68dd4e97484783ea8686605f",
+    "SampleSize": 51,
+    "Line": "3",
+    "Direction": 0,
+    "From": "RGM1O",
+    "To": "RGA11O",
+    "AvgDuration": 13
+  }
+]

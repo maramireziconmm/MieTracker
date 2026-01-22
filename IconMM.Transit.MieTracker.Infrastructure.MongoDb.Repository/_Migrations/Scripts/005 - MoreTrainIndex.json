@@ -1,0 +1,13 @@
+{
+  "command": {
+    "createIndexes": "Train",
+    "indexes": [
+      {
+        "key": {
+          "external_id": 1
+        },
+        "name": "external_id_1"
+      }
+    ]
+  }
+}

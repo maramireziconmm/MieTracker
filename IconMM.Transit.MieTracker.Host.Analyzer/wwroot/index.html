@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width,initial-scale=1" name="viewport"/>
+    <title>Grafo CV · 10 por fila · salto en L completo</title>
+    <style>
+        :root {
+            --bg: #0f172a;
+            --edge: #64748b;
+            --edge-hi: #22c55e;
+            --node: #3b82f6;
+            --node-border: #1e40af;
+            --node-text: #fff;
+            --time: #facc15;
+            --muted: #94a3b8;
+        }
+
+        html, body {
+            height: 100%
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: #fff;
+            font-family: ui-sans-serif, system-ui, Segoe UI, Roboto, Arial
+        }
+
+        .wrap {
+            max-width: 1600px;
+            margin: 0 auto;
+            padding: 12px
+        }
+
+        .legend {
+            font-size: 12px;
+            color: var(--muted);
+            margin-bottom: 8px
+        }
+
+        svg {
+            width: 100%;
+            display: block
+        }
+
+        .edge {
+            stroke: var(--edge);
+            stroke-width: 3;
+            fill: none;
+            marker-end: url(#arrow)
+        }
+
+        .edge-label {
+            font-size: 12px;
+            fill: var(--time);
+            font-weight: 800;
+            text-anchor: middle;
+            dominant-baseline: central
+        }
+
+        .node circle {
+            fill: var(--node);
+            stroke: var(--node-border);
+            stroke-width: 3;
+            filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .45));
+            transition: transform .15s ease, filter .15s ease, fill .15s ease, opacity .15s ease;
+        }
+
+        .node text {
+            fill: var(--node-text);
+            font-weight: 800;
+            font-size: 12px;
+            pointer-events: none;
+            paint-order: stroke;
+            stroke: #0b1220;
+            stroke-width: 3px;
+        }
+
+        .dim {
+            opacity: .25
+        }
+
+        .node.highlight circle {
+            fill: var(--edge-hi);
+            transform: scale(1.1);
+            filter: drop-shadow(0 0 8px rgba(34, 197, 94, .55))
+        }
+
+        .edge.on {
+            stroke: var(--edge-hi)
+        }
+
+        .edge-label.on {
+            fill: #eaffef
+        }
+
+        @media (max-width: 640px) {
+            .node text {
+                font-size: 11px
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="wrap">
+    <div class="legend">10 nodos por fila · intra-fila horizontal · salto en “L” por el centro (sin huecos) · hover
+        resalta el siguiente · tiempo sobre cada flecha
+    </div>
+    <svg aria-label="Grafo CV" id="svg" role="img"></svg>
+</div>
+
+<script>
+    (async function () {
+        // Parámetros
+        const MAX_PER_ROW = 10;   // nodos por fila
+        const PADDING = 32;       // margen interno
+        const V_GAP = 110;        // distancia vertical entre filas
+        const NODE_R = 25;        // radio de círculo
+
+        const svg = document.getElementById('svg');
+        const raw = await fetch('grafo.json').then(r => r.json());
+
+        // Edges en orden y secuencia de nodos (n0 = From del primero; luego todos los To)
+        const edges = raw.map((d, i) => ({i, from: d.From, to: d.To, sec: +d.AvgDuration}));
+        const seq = [];
+        for (let i = 0; i < edges.length; i++) {
+            if (i === 0) seq.push(edges[i].from);
+            seq.push(edges[i].to);
+        }
+
+        function render() {
+            svg.innerHTML = '';
+            // Marker flecha
+            const defs = ns('defs');
+            defs.appendChild(ns('marker', {
+                id: 'arrow',
+                viewBox: '0 0 10 10',
+                refX: '9',
+                refY: '5',
+                markerWidth: '7',
+                markerHeight: '7',
+                orient: 'auto-start-reverse'
+            })).appendChild(ns('path', {d: 'M 0 0 L 10 5 L 0 10 z', fill: 'var(--edge)'}));
+            svg.appendChild(defs);
+
+            // Partimos en filas con solape (último de fila == primero de la siguiente)
+            const rows = [];
+            for (let i = 0; i < seq.length;) {
+                const s = seq.slice(i, i + MAX_PER_ROW);
+                rows.push(s);
+                i += Math.max(1, MAX_PER_ROW - 1);
+            }
+
+            // Geometría responsive
+            const wrapW = document.querySelector('.wrap').clientWidth;
+            const colsMax = Math.max(...rows.map(r => r.length));
+            const innerW = Math.max(900, wrapW - PADDING * 2);
+            const gapX = innerW / Math.max(1, colsMax - 1);
+            const width = PADDING * 2 + gapX * (colsMax - 1);
+            const height = PADDING * 2 + V_GAP * (Math.max(1, rows.length - 1));
+            svg.setAttribute('viewBox', `0 0 ${width} ${height}`);
+            svg.style.height = (height + 60) + 'px';
+
+            // Posiciones secuenciales (orden de seq)
+            const pos = [];
+            rows.forEach((row, r) => row.forEach((name, c) => pos.push({
+                name,
+                x: PADDING + c * gapX,
+                y: PADDING + r * V_GAP,
+                r,
+                c
+            })));
+
+            const gEdges = svg.appendChild(ns('g'));
+            const gLabels = svg.appendChild(ns('g'));
+            const gNodes = svg.appendChild(ns('g'));
+
+            // Flechas
+            edges.forEach((e, i) => {
+                const A = pos[i], B = pos[i + 1];
+                const sameRow = (A.r === B.r);
+
+                let d, labelX, labelY;
+                if (sameRow) {
+                    // Horizontal entre bordes de nodos
+                    d = `M ${A.x + NODE_R} ${A.y} H ${B.x - NODE_R}`;
+                    labelX = (A.x + B.x) / 2;
+                    labelY = A.y - 14;
+                } else {
+                    // L COMPLETA por el centro entre filas (sin huecos)
+                    const midY = (A.y + B.y) / 2;
+                    // Salimos vertical desde el borde derecho de A hasta midY,
+                    // cruzamos horizontalmente por midY y entramos vertical al borde izquierdo de B.
+                    d = `M ${A.x + NODE_R} ${A.y} V ${midY} H ${B.x - NODE_R} V ${B.y}`;
+                    labelX = (A.x + B.x) / 2;
+                    labelY = midY - 10;
+                }
+
+                const path = ns('path', {d, class: 'edge', 'data-edge-idx': i});
+                gEdges.appendChild(path);
+
+                const t = ns('text', {class: 'edge-label', x: labelX, y: labelY});
+                t.textContent = `${e.sec}s`;
+                gLabels.appendChild(t);
+            });
+
+            // Nodos
+            const nodeGs = pos.map((p, i) => {
+                const g = ns('g', {class: 'node', transform: `translate(${p.x},${p.y})`, 'data-seq-idx': i});
+                g.appendChild(ns('circle', {r: NODE_R}));
+                const tx = ns('text', {x: 0, y: 4, 'text-anchor': 'middle'});
+                tx.textContent = p.name;
+                g.appendChild(tx);
+                gNodes.appendChild(g);
+                return g;
+            });
+
+            // Hover: resalta siguiente nodo y su flecha
+            const allEdges = [...gEdges.querySelectorAll('path.edge')];
+            const allLabs = [...gLabels.querySelectorAll('text.edge-label')];
+            nodeGs.forEach(g => {
+                g.addEventListener('mouseenter', () => {
+                    const i = +g.dataset.seqIdx, next = nodeGs[i + 1], ePath = allEdges[i], eLab = allLabs[i];
+                    nodeGs.forEach(n => n.classList.add('dim'));
+                    allEdges.forEach(e => e.classList.add('dim'));
+                    allLabs.forEach(l => l.classList.add('dim'));
+                    g.classList.remove('dim');
+                    g.classList.add('highlight');
+                    if (next) {
+                        next.classList.remove('dim');
+                        next.classList.add('highlight');
+                    }
+                    if (ePath) {
+                        ePath.classList.remove('dim');
+                        ePath.classList.add('on');
+                    }
+                    if (eLab) {
+                        eLab.classList.remove('dim');
+                        eLab.classList.add('on');
+                    }
+                });
+                g.addEventListener('mouseleave', () => {
+                    nodeGs.forEach(n => n.classList.remove('dim', 'highlight'));
+                    allEdges.forEach(e => e.classList.remove('dim', 'on'));
+                    allLabs.forEach(l => l.classList.remove('dim', 'on'));
+                });
+            });
+        }
+
+        function ns(tag, attrs = {}) {
+            const n = document.createElementNS('http://www.w3.org/2000/svg', tag);
+            for (const k in attrs) n.setAttribute(k, attrs[k]);
+            return n;
+        }
+
+        render();
+        let to = null;
+        addEventListener('resize', () => {
+            clearTimeout(to);
+            to = setTimeout(render, 120);
+        });
+    })();
+</script>
+</body>
+</html>

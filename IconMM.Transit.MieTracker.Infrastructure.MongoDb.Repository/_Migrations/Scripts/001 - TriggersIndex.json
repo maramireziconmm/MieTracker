@@ -1,0 +1,21 @@
+{
+  "command": {
+    "createIndexes": "Triggers",
+    "indexes": [
+      {
+        "key": {
+          "direction": 1,
+          "event_to_generate_deno": 1,
+          "evento_to_generate_id": 1,
+          "external_coltrol_point_id": 1,
+          "external_controlPoint_deno": 1,
+          "external_system_event_type_deno": 1,
+          "external_system_event_type_id": 1,
+          "external_system_id": 1,
+          "track_deno": 1
+        },
+        "name": "all_fields_index"
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "command": {
+    "createIndexes": "Train_Route",
+    "indexes": [
+      {
+        "key": {
+          "external_train_id": 1
+        },
+        "name": "external_train_id_1"
+      },
+      {
+        "key": {
+          "external_control_point_id": 1
+        },
+        "name": "external_control_point_id_1"
+      }
+    ]
+  }
+}

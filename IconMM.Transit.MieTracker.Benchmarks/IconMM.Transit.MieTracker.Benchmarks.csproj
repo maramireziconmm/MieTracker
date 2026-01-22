@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <OutputType>Exe</OutputType>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Artifact.Transit.MieTrackingDomainComponents"/>
+        <PackageReference Include="BenchmarkDotNet"/>
+        <PackageReference Include="Bogus"/>
+        <PackageReference Include="IconMM.Artifact.CoreDomainComponents"/>
+        <PackageReference Include="MQTTnet"/>
+        <PackageReference Include="Ulid"/>
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\IconMM.Transit.MieTracker.Infrastructure.MongoDb.QueryService\IconMM.Transit.MieTracker.Infrastructure.MongoDb.QueryService.csproj"/>
+        <ProjectReference Include="..\IconMM.Transit.MieTracker.Infrastructure.MongoDb.Repository\IconMM.Transit.MieTracker.Infrastructure.MongoDb.Repository.csproj"/>
+    </ItemGroup>
+
+</Project>

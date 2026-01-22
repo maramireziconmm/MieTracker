@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <Sdk Name="Aspire.AppHost.Sdk" Version="9.3.1"/>
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net9.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <UserSecretsId>17e38abe-9db5-449e-a52b-fd1aec23e2be</UserSecretsId>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Aspire.Hosting.AppHost"/>
+        <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions"/>
+        <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions"/>
+        <PackageReference Include="Microsoft.Extensions.Logging.Abstractions"/>
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\IconMM.Transit.MieTracker.Host.Connector\IconMM.Transit.MieTracker.Host.Connector.csproj"/>
+        <ProjectReference Include="..\IconMM.Transit.MieTracker.Host.Gateway\IconMM.Transit.MieTracker.Host.Gateway.csproj"/>
+        <ProjectReference Include="..\IconMM.Transit.MieTracker.Host.MieSimulator\IconMM.Transit.MieTracker.Host.MieSimulator.csproj"/>
+        <ProjectReference Include="..\IconMM.Transit.MieTracker.Host.Wrapper\IconMM.Transit.MieTracker.Host.Wrapper.csproj"/>
+    </ItemGroup>
+
+</Project>

@@ -1,0 +1,11 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="[Wrapper] Publish to TransIT folder" type="DotNetFolderPublish" factoryName="Publish to folder" folderName="Wrapper">
+    <riderPublish configuration="Release" delete_existing_files="true" platform="Any CPU" self_contained="true" target_folder="//int.iconmm.com/data/repositorioDevOps/Transporte/MieTracking/Wrapper" target_framework="net9.0" uuid_high="2760612330817405742" uuid_low="-8973586571319704407">
+      <runtimes>
+        <item value="win-x64" />
+        <item value="win-x86" />
+      </runtimes>
+    </riderPublish>
+    <method v="2" />
+  </configuration>
+</component>

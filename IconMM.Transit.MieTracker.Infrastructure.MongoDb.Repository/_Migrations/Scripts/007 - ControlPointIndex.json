@@ -1,0 +1,25 @@
+{
+  "command": {
+    "createIndexes": "Control_Points",
+    "indexes": [
+      {
+        "key": {
+          "external_id": 1
+        },
+        "name": "external_id_1"
+      },
+      {
+        "key": {
+          "mie_nemonic": 1
+        },
+        "name": "mie_nemonic_1"
+      },
+      {
+        "key": {
+          "mie_nemonics_external_system": 1
+        },
+        "name": "mie_nemonics_external_system_1"
+      }
+    ]
+  }
+}
